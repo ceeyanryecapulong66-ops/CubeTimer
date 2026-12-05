@@ -1,0 +1,11 @@
+{
+  "name": "CubeTimer 3x3",
+  "short_name": "CubeTimer",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10131c",
+  "theme_color": "#10131c",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
